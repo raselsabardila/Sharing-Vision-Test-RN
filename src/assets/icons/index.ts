@@ -1,0 +1,10 @@
+export { default as IconArrowLeft } from './ic-arrow-left.svg';
+export { default as IconArrowUp } from './ic-arrow-up.svg';
+export { default as IconArrowRightLeft } from './ic-arrow-right-left.svg';
+export { default as IconChart } from './ic-chart.svg';
+export { default as IconEye } from './ic-eye.svg';
+export { default as IconEyeSlash } from './ic-eye-slash.svg';
+export { default as IconGmail } from './ic-gmail.svg';
+export { default as IconInformationCircle } from './ic-information-circle.svg';
+export { default as IconLock } from './ic-lock.svg';
+export { default as IconMoney } from './ic-money.svg';
